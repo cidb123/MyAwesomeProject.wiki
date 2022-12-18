@@ -16,7 +16,7 @@ And here is the Park Features table that **may** or may not have taken me days t
 
 <img width="627" alt="Screen Shot 2022-12-18 at 12 36 53 AM" src="https://user-images.githubusercontent.com/89876397/208288916-d2a6878b-fa07-426f-9040-5b938c7d0e31.png">
 
-Park Rank is the four feature before divided by 4 to see which stadium had the biggest hitter friendly park features over all. It is no surprise that at the top is Colorado due to the high elevation. It should be noted that this may not be the same as [modern](https://www.espn.com/mlb/stats/parkfactor) park feature maps because of how stadiums will change their [dimensions](https://www.mlb.com/news/how-2022-camden-yards-changes-will-affect-hitters#:~:text=New%20dimensions%20likely%20to%20have%20prevented%20200%20home%20runs%20over%20past%20four%20years&text=In%20January%2C%20the%20Orioles%20announced,it%20nearly%20six%20feet%20taller) over time
+Park Rank is the four features divided by 4 and multiplied by 100 to see which stadium had the biggest hitter friendly park features over all. It is no surprise that at the top is Colorado due to the high elevation. It should be noted that this may not be the same as [modern](https://www.espn.com/mlb/stats/parkfactor) park feature maps because of how stadiums will change their [dimensions](https://www.mlb.com/news/how-2022-camden-yards-changes-will-affect-hitters#:~:text=New%20dimensions%20likely%20to%20have%20prevented%20200%20home%20runs%20over%20past%20four%20years&text=In%20January%2C%20the%20Orioles%20announced,it%20nearly%20six%20feet%20taller) over time
 
 
 
