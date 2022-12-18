@@ -34,7 +34,7 @@ Brute force method was also used to find the difference in means of the response
 
 <img width="1432" alt="Screen Shot 2022-12-17 at 11 59 50 PM" src="https://user-images.githubusercontent.com/89876397/208287628-f6fca4cd-1eec-4a46-80f3-72f046559178.png">
 
-as well as logistic regression
+as well as logistic regression which indicates the most important features when regressed on the the response (wins). Lower P values indicate a stronger relationship, with OPS at the top of the table.
 
 <img width="632" alt="Screen Shot 2022-12-18 at 12 00 34 AM" src="https://user-images.githubusercontent.com/89876397/208287646-6b3f44be-0856-448d-9358-a4a5d5ef1f0c.png">
 
