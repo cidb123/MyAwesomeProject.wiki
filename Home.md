@@ -8,3 +8,28 @@ I analyzed all team statistics and used the Park Factor metric to adjust for con
 The data was cleaned to only include regular season games `(game.type ="R")` and removed null values that would negatively impact the 100 day rolling averages I gathered. An interesting observation in the data I found was that in 2008 a few regular season games were played in the Tokyo dome in the Japan. I initially thought this was a mistake until I did a little more [research](https://www.baseball-reference.com/boxes/OAK/OAK200803250.shtml). Once I had all the data I needed I made sure to organize by date so that when separating with a train test split, the newest data would be tested on historical data. 
 
 ###  **Features Used**
+26 total features were used in this project, with 10 of them adjusted park factor features. Here is an example of features with column types <img width="544" alt="Screen Shot 2022-12-17 at 11 42 26 PM" src="https://user-images.githubusercontent.com/89876397/208287076-69653ab7-20b9-47fa-84d2-ab8c809dc099.png">
+
+###  **Features Analysis**
+[Pearson's Correlation](https://en.wikipedia.org/wiki/Pearson_correlation_coefficient) was used because all of features are continuous. 
+<img width="460" alt="Screen Shot 2022-12-17 at 11 45 25 PM" src="https://user-images.githubusercontent.com/89876397/208287230-bb826695-1950-4227-9c3f-33e1d7153bc0.png">
+The most correlated variables of BACON and Batting average make sense because Batting average makes up a part of BACON (Batting average on contact). 
+
+Box plots were also used to compare features by the response. 
+<img width="1381" alt="Screen Shot 2022-12-17 at 11 51 11 PM" src="https://user-images.githubusercontent.com/89876397/208287312-6d189cf3-21f4-4d6b-8ab9-f031b6c33b0f.png">
+
+These features make up a correlation matrix where it is clear to see the correlation between BACON and batting average.
+<img width="1201" alt="Screen Shot 2022-12-17 at 11 52 40 PM" src="https://user-images.githubusercontent.com/89876397/208287354-6c09685a-699e-4e1c-8e6b-6cb7285ec3be.png">
+Brute force method was also used to find the difference in means of the response.
+
+<img width="1432" alt="Screen Shot 2022-12-17 at 11 59 50 PM" src="https://user-images.githubusercontent.com/89876397/208287628-f6fca4cd-1eec-4a46-80f3-72f046559178.png">
+
+as well as logistic regression
+
+<img width="632" alt="Screen Shot 2022-12-18 at 12 00 34 AM" src="https://user-images.githubusercontent.com/89876397/208287646-6b3f44be-0856-448d-9358-a4a5d5ef1f0c.png">
+
+
+###  **Results**
+
+Running 4 Models on two datasets (one with adjusted park factors)
+
