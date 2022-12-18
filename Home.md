@@ -10,7 +10,13 @@ The data was cleaned to only include regular season games `(game.type ="R")` and
 ###  **Features Used**
 26 total features were used in this project, with 10 of them adjusted park factor features. Here is an example of features with column types 
 
-<img width="544" alt="Screen Shot 2022-12-17 at 11 42 26 PM" src="https://user-images.githubusercontent.com/89876397/208287076-69653ab7-20b9-47fa-84d2-ab8c809dc099.png">
+<img width="544" alt="Screen Shot 2022-12-17 at 11 42 26 PM" src="https://user-images.githubusercontent.com/89876397/208287076-69653ab7-20b9-47fa-84d2-ab8c809dc099.png"> 
+
+And here is the Park Features table that **may** or may not have taken me days to make. 
+
+<img width="627" alt="Screen Shot 2022-12-18 at 12 36 53 AM" src="https://user-images.githubusercontent.com/89876397/208288916-d2a6878b-fa07-426f-9040-5b938c7d0e31.png">
+
+
 
 ###  **Features Analysis**
 [Pearson's Correlation](https://en.wikipedia.org/wiki/Pearson_correlation_coefficient) was used because all of features are continuous. 
