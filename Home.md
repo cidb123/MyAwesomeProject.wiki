@@ -33,3 +33,20 @@ as well as logistic regression
 
 Running 4 Models on two datasets (one with adjusted park factors)
 
+Led to results that improved upon a coin flip. But only barely. 
+
+The four models used where
+ * [Random Forest](https://en.wikipedia.org/wiki/Random_forest)
+ * [Support Vector Machine](https://en.wikipedia.org/wiki/Support_vector_machine)
+ * [Naive Bayes](https://en.wikipedia.org/wiki/Naive_Bayes_classifier)
+ * [Logistic Regression](https://en.wikipedia.org/wiki/Logistic_regression)
+
+The results display slightly better results when accounting for park factors. 
+<img width="363" alt="Screen Shot 2022-12-18 at 12 01 24 AM" src="https://user-images.githubusercontent.com/89876397/208287843-52f7b85d-b503-45ba-b0ae-a8e401dc4403.png">
+
+<img width="424" alt="Screen Shot 2022-12-18 at 12 01 29 AM" src="https://user-images.githubusercontent.com/89876397/208287846-5b63c7f5-89ed-4a98-a074-c34d7e1c0b8d.png">
+
+
+
+
+
