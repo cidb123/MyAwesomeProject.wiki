@@ -34,7 +34,9 @@ Brute force method was also used to find the difference in means of the response
 
 <img width="1432" alt="Screen Shot 2022-12-17 at 11 59 50 PM" src="https://user-images.githubusercontent.com/89876397/208287628-f6fca4cd-1eec-4a46-80f3-72f046559178.png">
 
-as well as logistic regression which indicates the most important features when regressed on the the response (wins). Lower P values indicate a stronger relationship, with OPS at the top of the table.
+as well as logistic regression which indicates the most important features when regressed on the the response (wins). Lower P values indicate a stronger relationship, with OPS at the top of the table.The feature with the strongest relationship looks to be [OPS](https://www.mlb.com/glossary/standard-stats/on-base-plus-slugging), which could be because it accounts for a tremendous amount of information (OBP + SLUG). The least important feature looks to be strikeout per at bat, could be because strikeouts do not amount to wins the same way hits and home runs could.
+
+
 
 <img width="632" alt="Screen Shot 2022-12-18 at 12 00 34 AM" src="https://user-images.githubusercontent.com/89876397/208287646-6b3f44be-0856-448d-9358-a4a5d5ef1f0c.png">
 
@@ -58,9 +60,7 @@ The results display slightly better results when accounting for park factors.
 <img width="424" alt="Screen Shot 2022-12-18 at 12 01 29 AM" src="https://user-images.githubusercontent.com/89876397/208287846-5b63c7f5-89ed-4a98-a074-c34d7e1c0b8d.png">
 
 Logistic regression, one of the more simple models, was the most predictive on the test dataset. 
-It is interesting to note that the random forest had the same results when adjusting for park factor.
-The most predictive feature looks to be [OPS](https://www.mlb.com/glossary/standard-stats/on-base-plus-slugging), which could be because it accounts for a tremendous amount of information (OBP + SLUG). The least important feature looks to be strikeout per at bat, could be because  
-strikeouts do not amount to wins the same way hits and home runs could.
+It is interesting to note that the random forest had the same results when adjusting for park factor. Higher [recall](https://en.wikipedia.org/wiki/Precision_and_recall#:~:text=Higher%20precision%20means%20that%20an,irrelevant%20ones%20are%20also%20returned).) scores almost across the board indicate that more relevant wins were accurately predicted. I wouldn't use these models to bet on home wins, but if I had to I would use one of these over a coin flip.
 
 
 
