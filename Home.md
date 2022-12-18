@@ -61,6 +61,8 @@ The results display slightly better results when accounting for park factors.
 
 * Logistic regression, one of the more simple models, was the most predictive on the test dataset. 
 * It is interesting to note that the random forest had the same results when adjusting for park factor. 
+
+
 Higher [recall](https://en.wikipedia.org/wiki/Precision_and_recall#:~:text=Higher%20precision%20means%20that%20an,irrelevant%20ones%20are%20also%20returned) scores almost across the board indicate that more relevant wins were accurately predicted. I wouldn't use these models to bet on home wins, but if I had to I would use one of these over a coin flip.
 
 
