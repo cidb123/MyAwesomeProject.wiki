@@ -12,14 +12,16 @@ The data was cleaned to only include regular season games `(game.type ="R")` and
 
 ###  **Features Analysis**
 [Pearson's Correlation](https://en.wikipedia.org/wiki/Pearson_correlation_coefficient) was used because all of features are continuous. 
+
+
 <img width="460" alt="Screen Shot 2022-12-17 at 11 45 25 PM" src="https://user-images.githubusercontent.com/89876397/208287230-bb826695-1950-4227-9c3f-33e1d7153bc0.png">
 The most correlated variables of BACON and Batting average make sense because Batting average makes up a part of BACON (Batting average on contact). 
 
 Box plots were also used to compare features by the response. 
-<img width="1381" alt="Screen Shot 2022-12-17 at 11 51 11 PM" src="https://user-images.githubusercontent.com/89876397/208287312-6d189cf3-21f4-4d6b-8ab9-f031b6c33b0f.png">
+<img width="900" alt="Screen Shot 2022-12-17 at 11 51 11 PM" src="https://user-images.githubusercontent.com/89876397/208287312-6d189cf3-21f4-4d6b-8ab9-f031b6c33b0f.png">
 
 These features make up a correlation matrix where it is clear to see the correlation between BACON and batting average.
-<img width="1201" alt="Screen Shot 2022-12-17 at 11 52 40 PM" src="https://user-images.githubusercontent.com/89876397/208287354-6c09685a-699e-4e1c-8e6b-6cb7285ec3be.png">
+<img width="900" alt="Screen Shot 2022-12-17 at 11 52 40 PM" src="https://user-images.githubusercontent.com/89876397/208287354-6c09685a-699e-4e1c-8e6b-6cb7285ec3be.png">
 Brute force method was also used to find the difference in means of the response.
 
 <img width="1432" alt="Screen Shot 2022-12-17 at 11 59 50 PM" src="https://user-images.githubusercontent.com/89876397/208287628-f6fca4cd-1eec-4a46-80f3-72f046559178.png">
@@ -46,6 +48,7 @@ The results display slightly better results when accounting for park factors.
 
 <img width="424" alt="Screen Shot 2022-12-18 at 12 01 29 AM" src="https://user-images.githubusercontent.com/89876397/208287846-5b63c7f5-89ed-4a98-a074-c34d7e1c0b8d.png">
 
+It is interesting to note that the random forest had the same results when adjusting for park factor.
 
 
 
