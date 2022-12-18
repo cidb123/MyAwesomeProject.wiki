@@ -8,7 +8,9 @@ I analyzed all team statistics and used the Park Factor metric to adjust for con
 The data was cleaned to only include regular season games `(game.type ="R")` and removed null values that would negatively impact the 100 day rolling averages I gathered. An interesting observation in the data I found was that in 2008 a few regular season games were played in the Tokyo dome in the Japan. I initially thought this was a mistake until I did a little more [research](https://www.baseball-reference.com/boxes/OAK/OAK200803250.shtml). Once I had all the data I needed I made sure to organize by date so that when separating with a train test split, the newest data would be tested on historical data. 
 
 ###  **Features Used**
-26 total features were used in this project, with 10 of them adjusted park factor features. Here is an example of features with column types <img width="544" alt="Screen Shot 2022-12-17 at 11 42 26 PM" src="https://user-images.githubusercontent.com/89876397/208287076-69653ab7-20b9-47fa-84d2-ab8c809dc099.png">
+26 total features were used in this project, with 10 of them adjusted park factor features. Here is an example of features with column types 
+
+<img width="544" alt="Screen Shot 2022-12-17 at 11 42 26 PM" src="https://user-images.githubusercontent.com/89876397/208287076-69653ab7-20b9-47fa-84d2-ab8c809dc099.png">
 
 ###  **Features Analysis**
 [Pearson's Correlation](https://en.wikipedia.org/wiki/Pearson_correlation_coefficient) was used because all of features are continuous. 
