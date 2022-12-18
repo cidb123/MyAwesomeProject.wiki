@@ -15,13 +15,19 @@ The data was cleaned to only include regular season games `(game.type ="R")` and
 
 
 <img width="460" alt="Screen Shot 2022-12-17 at 11 45 25 PM" src="https://user-images.githubusercontent.com/89876397/208287230-bb826695-1950-4227-9c3f-33e1d7153bc0.png">
+
+
 The most correlated variables of BACON and Batting average make sense because Batting average makes up a part of BACON (Batting average on contact). 
 
 Box plots were also used to compare features by the response. 
 <img width="900" alt="Screen Shot 2022-12-17 at 11 51 11 PM" src="https://user-images.githubusercontent.com/89876397/208287312-6d189cf3-21f4-4d6b-8ab9-f031b6c33b0f.png">
 
 These features make up a correlation matrix where it is clear to see the correlation between BACON and batting average.
+
+
 <img width="900" alt="Screen Shot 2022-12-17 at 11 52 40 PM" src="https://user-images.githubusercontent.com/89876397/208287354-6c09685a-699e-4e1c-8e6b-6cb7285ec3be.png">
+
+
 Brute force method was also used to find the difference in means of the response.
 
 <img width="1432" alt="Screen Shot 2022-12-17 at 11 59 50 PM" src="https://user-images.githubusercontent.com/89876397/208287628-f6fca4cd-1eec-4a46-80f3-72f046559178.png">
@@ -35,7 +41,7 @@ as well as logistic regression
 
 Running 4 Models on two datasets (one with adjusted park factors)
 
-Led to results that improved upon a coin flip. But only barely. 
+Led to results that improved upon a coin flip. But only barely. Four models were chosen due to their ability to use a categorical binomial predictor and quickness to run.
 
 The four models used where
  * [Random Forest](https://en.wikipedia.org/wiki/Random_forest)
@@ -44,10 +50,12 @@ The four models used where
  * [Logistic Regression](https://en.wikipedia.org/wiki/Logistic_regression)
 
 The results display slightly better results when accounting for park factors. 
+
 <img width="363" alt="Screen Shot 2022-12-18 at 12 01 24 AM" src="https://user-images.githubusercontent.com/89876397/208287843-52f7b85d-b503-45ba-b0ae-a8e401dc4403.png">
 
 <img width="424" alt="Screen Shot 2022-12-18 at 12 01 29 AM" src="https://user-images.githubusercontent.com/89876397/208287846-5b63c7f5-89ed-4a98-a074-c34d7e1c0b8d.png">
 
+Logistic regression, one of the more simple models, was the most predictive on the test dataset. 
 It is interesting to note that the random forest had the same results when adjusting for park factor.
 The most predictive feature looks to be [OPS](https://www.mlb.com/glossary/standard-stats/on-base-plus-slugging), which could be because it accounts for a tremendous amount of information (OBP + SLUG). The least important feature looks to be strikeout per at bat, could be because  
 strikeouts do not amount to wins the same way hits and home runs could.
