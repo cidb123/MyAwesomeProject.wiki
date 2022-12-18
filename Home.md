@@ -49,7 +49,8 @@ The results display slightly better results when accounting for park factors.
 <img width="424" alt="Screen Shot 2022-12-18 at 12 01 29 AM" src="https://user-images.githubusercontent.com/89876397/208287846-5b63c7f5-89ed-4a98-a074-c34d7e1c0b8d.png">
 
 It is interesting to note that the random forest had the same results when adjusting for park factor.
-
+The most predictive feature looks to be [OPS](https://www.mlb.com/glossary/standard-stats/on-base-plus-slugging), which could be because it accounts for a tremendous amount of information (OBP + SLUG). The least important feature looks to be strikeout per at bat, could be because  
+strikeouts do not amount to wins the same way hits and home runs could.
 
 
 
